@@ -1,6 +1,6 @@
 import {
   Activity, ArrowLeft, ArrowUpLeft, Award, Bell, ChevronLeft, ChevronUp,
-  CircleHelp, Flame, Medal, Menu, MoreHorizontal, Play, ShieldCheck,
+  Flame, Medal, Menu, ShieldCheck,
   Sparkles, Target, Trophy, Users, Zap
 } from 'lucide-react'
 
