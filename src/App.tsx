@@ -1,6 +1,6 @@
 import {
-  Activity, Award, Bell, ChevronLeft, ChevronRight, Flame,
-  Footprints, Medal, MoreHorizontal, Plus, Settings, ShieldCheck,
+  Activity, Bell, ChevronLeft, Flame,
+  Footprints, Medal, MoreHorizontal, Settings, ShieldCheck,
   Target, Trophy, TrendingUp, UserRound, Zap
 } from 'lucide-react'
 
