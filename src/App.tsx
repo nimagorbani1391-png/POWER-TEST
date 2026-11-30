@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import {
   Activity, ArrowLeft, Award, BarChart3, Check, ChevronLeft,
-  CircleUserRound, Dumbbell, Flame, House, Medal, Play,
+  CircleUserRound, Dumbbell, House, Play,
   Plus, Trophy, UserRound, X, Zap
 } from 'lucide-react'
 
