@@ -59,9 +59,15 @@ export default function App() {
 
       {screen === 'setup' ? (
         <section className="setup-screen">
-          <div className="intro">
-            <h1>شمارش شنا سوئدی</h1>
-            <p>تعداد تکرار موردنظرت را انتخاب کن.</p>
+          <div className="setup-hero">
+            <div className="hero-topline"><span className="hero-mark">P</span><span>تمرین هوشمند</span></div>
+            <div className="hero-copy">
+              <span>POWER TEST / PUSH UP</span>
+              <h1>هدف امروزت<br/>چند تا شناست؟</h1>
+              <p>تعداد را مشخص کن؛ بقیه‌اش با ما.</p>
+            </div>
+            <div className="hero-orbit orbit-one"/><div className="hero-orbit orbit-two"/>
+            <div className="hero-number">01</div>
           </div>
 
           <div className="target-card">
