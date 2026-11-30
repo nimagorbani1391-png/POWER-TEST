@@ -60,9 +60,8 @@ export default function App() {
       {screen === 'setup' ? (
         <section className="setup-screen">
           <div className="intro">
-            <span className="eyebrow">آماده‌ای شروع کنی؟</span>
-            <h1>هدف خودت رو<br/><span>مشخص کن.</span></h1>
-            <p>تعداد شناهایی که می‌خوای انجام بدی رو وارد کن.</p>
+            <h1>شمارش شنا سوئدی</h1>
+            <p>تعداد تکرار موردنظرت را انتخاب کن.</p>
           </div>
 
           <div className="target-card">
