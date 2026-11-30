@@ -6,16 +6,25 @@
 .brand{display:flex;align-items:center;gap:10px;color:var(--blue);font-size:15px;font-weight:900;letter-spacing:.35px;text-decoration:none;direction:ltr}
 .brand-mark{width:34px;height:34px;border-radius:10px;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:21px;font-weight:900}
 .icon-button{width:42px;height:42px;border:0;border-radius:50%;background:#f2f4f7;color:#344054;display:grid;place-items:center}
-.setup-screen{padding:42px 0 24px}.intro{margin-bottom:28px}
-.intro h1{font-size:25px;line-height:1.5;margin:0 0 7px;font-weight:800;color:var(--ink)}
-.intro p{font-size:14px;line-height:1.9;color:var(--muted);margin:0}
-.target-card{border:1px solid var(--line);border-radius:22px;padding:22px 20px;margin-bottom:22px}
+.setup-screen{padding:22px 0 30px}
+.setup-hero{height:245px;position:relative;overflow:hidden;border-radius:25px;background:var(--blue);color:#fff;padding:20px 22px 24px;margin-bottom:20px;isolation:isolate}
+.hero-topline{display:flex;align-items:center;gap:9px;font-size:12px;font-weight:700;position:relative;z-index:2}
+.hero-mark{width:29px;height:29px;border-radius:9px;background:#fff;color:var(--blue);display:grid;place-items:center;font-size:18px;font-weight:900}
+.hero-copy{position:relative;z-index:2;margin-top:25px}
+.hero-copy>span{font-size:9px;letter-spacing:1.6px;font-weight:800;opacity:.72;direction:ltr;display:block;text-align:right}
+.hero-copy h1{font-size:30px;line-height:1.45;letter-spacing:-.6px;margin:9px 0 6px;font-weight:900;color:#fff}
+.hero-copy p{font-size:12px;color:#fff;opacity:.82;margin:0}
+.hero-number{position:absolute;left:18px;bottom:-27px;font-size:142px;line-height:1;font-weight:900;color:#fff;opacity:.10;z-index:1;direction:ltr}
+.hero-orbit{position:absolute;border:1px solid #ffffff35;border-radius:50%;z-index:0}
+.orbit-one{width:210px;height:210px;left:-95px;top:78px}
+.orbit-two{width:285px;height:285px;left:-133px;top:40px}
+.target-card{border:1px solid #e4e7ff;border-radius:23px;padding:23px 20px 20px;margin-bottom:18px;box-shadow:0 12px 35px #0000ff0b}
 .target-card-heading{display:flex;align-items:center;gap:13px;padding-bottom:22px;border-bottom:1px solid var(--line)}
 .target-icon{width:44px;height:44px;border-radius:14px;background:#f0f0ff;color:var(--blue);display:grid;place-items:center}
 .field-label{font-size:12px;color:var(--muted)}.target-card-heading h2{font-size:19px;font-weight:900;margin:3px 0 0;color:var(--ink)}
 .target-input-wrap{display:flex;align-items:center;gap:12px;padding:23px 0 16px}
 .target-input-wrap label{font-size:14px;font-weight:700;color:#344054}
-.target-input-wrap input{margin-right:auto;width:116px;height:58px;border:1px solid #d0d5dd;border-radius:13px;text-align:center;font-size:25px;font-weight:900;color:var(--blue);outline:none;direction:ltr}
+.target-input-wrap input{margin-right:auto;width:126px;height:66px;border:1.5px solid #d9dcff;border-radius:15px;text-align:center;font-size:30px;font-weight:900;color:var(--blue);outline:none;direction:ltr;background:#f8f8ff}
 .target-input-wrap input:focus{border:2px solid var(--blue)}
 .unit-label{font-size:13px;color:var(--muted)}
 .quick-targets{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
@@ -44,6 +53,6 @@
 .session-note{font-size:11px;line-height:1.9;text-align:center;color:#98a2b3;margin:8px 10px 0}
 .complete-screen{padding:76px 0 30px;text-align:center}.complete-icon{width:76px;height:76px;margin:0 auto 24px;border-radius:24px;background:var(--blue);color:#fff;display:grid;place-items:center}
 .complete-screen h1{font-size:40px;font-weight:900;margin:10px 0}.complete-screen p{color:var(--muted);font-size:14px;margin:0 0 32px}
-@media(min-width:700px){.app{padding-left:34px;padding-right:34px}.setup-screen{padding-top:58px}}
-@media(max-width:420px){.app{padding-left:20px;padding-right:20px}.header{height:70px}.setup-screen{padding-top:32px}}
+@media(min-width:700px){.app{padding-left:34px;padding-right:34px}.setup-screen{padding-top:30px}.setup-hero{height:270px;padding:23px 26px}.hero-copy{margin-top:34px}.hero-copy h1{font-size:34px}}
+@media(max-width:420px){.app{padding-left:18px;padding-right:18px}.header{height:70px}.setup-screen{padding-top:17px}.setup-hero{height:225px;padding:17px 18px;border-radius:22px}.hero-copy{margin-top:22px}.hero-copy h1{font-size:27px}.hero-number{font-size:124px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
