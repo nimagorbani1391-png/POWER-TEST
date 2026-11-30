@@ -8,7 +8,7 @@ export default function App() {
   const [brandText, setBrandText] = useState('')
 
   useEffect(() => {
-    const name = 'POWER TEST'
+    const name = '𝐏𝐨𝐰𝐞𝐫 𝐓𝐞𝐬𝐭'
     let index = 0
     const timer = window.setInterval(() => {
       index += 1
