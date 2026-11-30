@@ -5,6 +5,18 @@ type Screen = 'setup' | 'session'
 
 export default function App() {
   const [screen, setScreen] = useState<Screen>('setup')
+  const [brandText, setBrandText] = useState('')
+
+  useEffect(() => {
+    const name = 'POWER TEST'
+    let index = 0
+    const timer = window.setInterval(() => {
+      index += 1
+      setBrandText(name.slice(0, index))
+      if (index >= name.length) window.clearInterval(timer)
+    }, 115)
+    return () => window.clearInterval(timer)
+  }, [])
   const [targetInput, setTargetInput] = useState('20')
   const [target, setTarget] = useState(20)
   const [reps, setReps] = useState(0)
@@ -52,7 +64,7 @@ export default function App() {
     <main className="app">
       <header className="header">
         <a className="brand" href="#home" onClick={event => { event.preventDefault(); backToSetup() }}>
-          <span className="brand-mark">P</span><span>POWER TEST</span>
+          <span className="brand-name">{brandText}<i aria-hidden="true" /></span>
         </a>
         {screen !== 'setup' && <button className="icon-button" onClick={backToSetup} aria-label="بازگشت"><X size={21}/></button>}
       </header>
