@@ -96,7 +96,7 @@ export default function App() {
           </button>
           <p className="helper"><Camera size={16}/> در مرحله بعد دوربین فعال می‌شود.</p>
         </section>
-      ) : screen === 'session' ? (
+      ) : (
         <section className="session-screen">
           <div className="session-heading">
             <div><span className="eyebrow">هدف تمرین</span><h1>شنا سوئدی</h1></div>
