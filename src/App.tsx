@@ -52,17 +52,8 @@ export default function App() {
             <p>تمرکزت روی حرکت باشه؛ شمارش رو به ما بسپار.</p>
           </div>
           <div className="exercise-card">
-            <div className="exercise-visual" aria-hidden="true">
-              <svg viewBox="0 0 320 190">
-                <path d="M22 157H298" stroke="currentColor" strokeWidth="3" strokeLinecap="round" opacity=".22"/>
-                <circle cx="91" cy="74" r="16" fill="currentColor"/>
-                <path d="M108 86L155 106L211 100L250 127" stroke="currentColor" strokeWidth="13" strokeLinecap="round" strokeLinejoin="round" fill="none"/>
-                <path d="M154 106L132 145M211 100L229 146M250 127L278 151" stroke="currentColor" strokeWidth="11" strokeLinecap="round" fill="none"/>
-                <path d="M119 92L75 119L47 145" stroke="currentColor" strokeWidth="10" strokeLinecap="round" fill="none"/>
-              </svg>
-            </div>
             <div className="exercise-copy">
-              <div><span className="exercise-label">حرکت فعلی</span><h2>شنا سوئدی</h2></div>
+              <div><span className="exercise-label">حرکت انتخاب‌شده</span><h2>شنا سوئدی</h2></div>
               <span className="exercise-tag">آماده شروع</span>
             </div>
           </div>
