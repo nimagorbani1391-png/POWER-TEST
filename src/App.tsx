@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
-import { Camera, Check, ChevronLeft, Target, X } from 'lucide-react'
+import { Camera, ChevronLeft, Target, X } from 'lucide-react'
 
-type Screen = 'setup' | 'session' | 'complete'
+type Screen = 'setup' | 'session'
 
 export default function App() {
   const [screen, setScreen] = useState<Screen>('setup')
@@ -46,11 +46,6 @@ export default function App() {
     stopCamera()
     setScreen('setup')
     setCameraState('idle')
-  }
-
-  function finishSession() {
-    stopCamera()
-    setScreen('complete')
   }
 
   return (
@@ -132,14 +127,6 @@ export default function App() {
             <span>آماده‌سازی تشخیص حرکت</span>
           </div>
           <p className="session-note">شمارش دستی وجود ندارد؛ عدد فقط باید پس از تشخیص صحیح حرکت توسط دوربین افزایش پیدا کند.</p>
-        </section>
-      ) : (
-        <section className="complete-screen">
-          <div className="complete-icon"><Check size={34}/></div>
-          <span className="eyebrow">تمرین تمام شد</span>
-          <h1>آفرین!</h1>
-          <p>هدف {target.toLocaleString('fa-IR')} تکرار برای این تمرین ثبت شد.</p>
-          <button className="primary-button" onClick={backToSetup}>تمرین جدید <ChevronLeft className="button-arrow" size={22}/></button>
         </section>
       )}
     </main>
